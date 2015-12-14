@@ -1,3 +1,3 @@
-Home
-* Development
-* Usage
+* [[Home]]
+ * [[Development]]
+ * [[Usage]]
